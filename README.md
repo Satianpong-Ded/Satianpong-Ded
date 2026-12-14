@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Satianpong-Ded</h1>
+<h1 align="center">Hi , I'm Satianpong-Ded</h1>
 <h3 align="center">Embedded Systems & Firmware Developer</h3>
 <p align="center">Building reliable hardware–software solutions, from PCB and FPGA to firmware.</p>
 
