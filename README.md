@@ -9,24 +9,16 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 🔭 Currently working on **Embedded Systems with C++**
-- 🌱 Currently learning **Embedded Systems & Firmware**
-- 👯 Open to collaborating on **PCB projects**
-- 🤝 Looking for help with **Xilinx ISE**
-- 💬 Ask me about **Embedded Systems**
-- ⚡ Fun fact: **I'm a programmer**
+Currently working on **Embedded Systems with C++**
+  Currently learning **Embedded Systems & Firmware**
+  Open to collaborating on **PCB projects**
+  Looking for help with **Xilinx ISE**
+  Ask me about **Embedded Systems**
+  Fun fact: **I'm a programmer**
 
-## 📌 Featured Projects
-
-| Project | Focus |
-| :--- | :--- |
-| [**embedded-fullcpp**](https://github.com/Satianpong-Ded/embedded-fullcpp) | Embedded development in C++ |
-| [**Hydroponic_PCB**](https://github.com/Satianpong-Ded/Hydroponic_PCB) | PCB design for hydroponics |
-| [**Factorial-microprocessor-8bit**](https://github.com/Satianpong-Ded/Factorial-microprocessor-8bit) | 8-bit factorial microprocessor (Xilinx ISE) |
-
-## 🛠️ Core Skills
+## Core Skills
 
 <p>
   <img src="https://skillicons.dev/icons?i=c,cpp,arduino,linux,git" alt="C, C++, Arduino, Linux, Git" />
@@ -38,9 +30,7 @@
   <img src="https://img.shields.io/badge/Firmware-455A64?style=for-the-badge" alt="Firmware" />
 </p>
 
-<details>
-<summary><b>🧰 Other Languages & Tools</b></summary>
-<br />
+## Other Languages & Tools
 
 **Languages**
 
@@ -65,9 +55,7 @@
 
 <img src="https://skillicons.dev/icons?i=figma,ps,blender,unity,unreal" alt="Figma, Photoshop, Blender, Unity, Unreal Engine" />
 
-</details>
-
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Satianpong-Ded&theme=tokyonight" alt="Profile summary" />
