@@ -11,12 +11,12 @@
 
 ## About Me
 
-Currently working on **Embedded Systems with C++**
-  Currently learning **Embedded Systems & Firmware**
-  Open to collaborating on **PCB projects**
-  Looking for help with **Xilinx ISE**
-  Ask me about **Embedded Systems**
-  Fun fact: **I'm a programmer**
+- Currently working on **Embedded Systems with C++**
+- Currently learning **Embedded Systems & Firmware**
+- Open to collaborating on **PCB projects**
+- Looking for help with **Xilinx ISE**
+- Ask me about **Embedded Systems**
+- Fun fact: **I'm a programmer**
 
 ## Core Skills
 
