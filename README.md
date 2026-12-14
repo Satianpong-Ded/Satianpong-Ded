@@ -38,18 +38,11 @@
 
 **Frameworks & Mobile**
 
-<img src="https://skillicons.dev/icons?i=flutter,django,dotnet,nodejs,nextjs,electron,bootstrap" alt="Flutter, Django, .NET, Node.js, Next.js, Electron, Bootstrap" />
-
-<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-<img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white" alt="CodeIgniter" />
+<img src="https://skillicons.dev/icons?i=flutter,django,dotnet,nodejs,nextjs,electron,bootstrap" height="48" alt="Flutter, Django, .NET, Node.js, Next.js, Electron, Bootstrap" /> <img src="icons/android.svg" height="48" alt="Android" /> <img src="icons/codeigniter.svg" height="48" alt="CodeIgniter" />
 
 **Databases & DevOps**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,docker,nginx,azure,grafana" alt="MySQL, PostgreSQL, Firebase, Docker, Nginx, Azure, Grafana" />
-
-<img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" />
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square" alt="Microsoft SQL Server" />
-<img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square" alt="Oracle" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,docker,nginx,azure,grafana" height="48" alt="MySQL, PostgreSQL, Firebase, Docker, Nginx, Azure, Grafana" /> <img src="icons/mariadb.svg" height="48" alt="MariaDB" /> <img src="icons/microsoftsqlserver.svg" height="48" alt="Microsoft SQL Server" /> <img src="icons/oracle.svg" height="48" alt="Oracle" />
 
 **Design & Game Dev**
 
